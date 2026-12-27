@@ -156,7 +156,7 @@ main{max-width:1100px;margin-left:auto;margin-right:auto}
  <div id="hostReactionFloat" aria-live="polite" style="font-size:28px;min-height:38px"></div>
 </section><p class="muted">La cámara y el micrófono se activan únicamente cuando pulses Iniciar LIVE. No hay período de prueba gratuito. El LIVE se habilita únicamente para negocios aprobados con suscripción activa.</p></section></main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
-const SUPABASE_URL="https://zuwtgglbjxxozhypxucr.supabase.co",SUPABASE_KEY="sb_publishable_RDprODytm8SdfOJxtDsE5Q_v5uNy6Ro",db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const SUPABASE_URL="https://hapiyemxkscuctzbpzrk.supabase.co",SUPABASE_KEY="sb_publishable_flNKGWkawScLFc0MoyQMgw_q_UU3ziO",db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 let businessId=new URLSearchParams(location.search).get("negocio"),loginPanel=document.getElementById("loginPanel"),hostPanel=document.getElementById("hostPanel"),statusBox=document.getElementById("status"),preview=document.getElementById("preview");
 let liveRoom=null,localStream=null,livekit=null,filteredStream=null,filterCanvas=null,filterFrame=null,filterSource=null,externalEgressId=null,faceLandmarker=null,faceFrameCount=0,lastFaceResults=null;
 function message(t){statusBox.textContent=t}
